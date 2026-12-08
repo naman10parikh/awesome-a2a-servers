@@ -159,6 +159,7 @@ Below is a list of A2A server implementations, categorized by their primary func
 * 📇 [Social Media Poster](https://github.com/nexio-t/social-media-poster) - Social media posting automation tool
 * 📇 [TSOA MCP](https://github.com/BitHighlander/tsoa-mcp) - TSOA-based Model Context Protocol implementation
 * 🐍 [Atlas Backend](https://github.com/KB01111/Atlas-Backend) - Backend server for Atlas productivity platform
+* 📇 [IMBA Wallet Agent MCP & A2A](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed Streamable HTTP MCP servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 prepaid), OpenAPI 3.0.3, and live A2A Agent Card (`https://imbawallet.com/.well-known/agent.json`) for virtual Visa/Mastercard cards, 150+ country eSIMs, and 20,000+ gift cards (zero crypto withdrawals).
 
 ### 💬 Communication Services
 
