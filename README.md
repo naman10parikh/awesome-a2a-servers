@@ -202,6 +202,7 @@ Below is a list of A2A server implementations, categorized by their primary func
 * 🐍 [Smart Crypto Portfolio Manager](https://github.com/tonycai/smart_crypto_portfolio_manager) - A sophisticated multi-agent system for intelligent cryptocurrency portfolio management using A2A communication
 * 📇 [Tradeline AI](https://github.com/RibbonBlockchain/TradelineAI) - Credit Economy for AI Agents
 * 📇 [BSV-MCP](https://github.com/b-open-io/bsv-mcp) - An MCP Server for Bitcoin SV
+* 📇 ☁️ [TxGuard](https://github.com/idioma/txguard) - Hosted A2A agent that checks unsigned Web3 transactions, tokens and EIP-712 signatures before an agent signs them.
 
 ### 🧠 Knowledge & Research
 
