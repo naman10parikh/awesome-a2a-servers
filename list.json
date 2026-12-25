@@ -1,7 +1,7 @@
 {
   "name": "Awesome A2A Servers",
   "source": "README.md",
-  "count": 177,
+  "count": 178,
   "sections": [
     "Official Resources",
     "Clients",
@@ -895,6 +895,26 @@
       "os": [],
       "marks": [
         "📇"
+      ]
+    },
+    {
+      "name": "TxGuard",
+      "url": "https://github.com/idioma/txguard",
+      "description": "Hosted A2A agent that checks unsigned Web3 transactions, tokens and EIP-712 signatures before an agent signs them.",
+      "section": "Server Implementations",
+      "category": "Financial Services",
+      "official": false,
+      "docs": false,
+      "languages": [
+        "TypeScript/JavaScript"
+      ],
+      "scope": [
+        "cloud"
+      ],
+      "os": [],
+      "marks": [
+        "📇",
+        "☁️"
       ]
     },
     {
